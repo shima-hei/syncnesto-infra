@@ -3,7 +3,7 @@ services:
     image: localstack/localstack-pro:2026.06.0
     container_name: syncnesto-localstack
     ports:
-      - "4566:4566"
+      - "127.0.0.1:4566:4566"
     environment:
       - LOCALSTACK_AUTH_TOKEN=${LOCALSTACK_AUTH_TOKEN:?Set LOCALSTACK_AUTH_TOKEN in .env}
       - SERVICES=s3,sqs
